@@ -1,0 +1,16 @@
+-- ============================================================================
+-- Pet Care & Adoption Network - Demo Seed SQL (Reference)
+-- Note: Prefer running `D:\xampp\php\php.exe database/seed.php` so password
+-- hashes are freshly generated with PHP's password_hash(PASSWORD_DEFAULT).
+-- Demo Password for ALL seeded accounts: Pass@1234
+-- ============================================================================
+-- Accounts seeded by database/seed.php:
+--   manager@petcare.com    (role: manager, status: active)
+--   owner@petcare.com      (role: owner,   status: active)  - Rahim Uddin
+--   sadia@petcare.com      (role: owner,   status: active)  - Sadia Islam
+--   drkarim@petcare.com    (role: vet,     status: active)  - Dr. Karim
+--   drsalam@petcare.com    (role: vet,     status: pending) - Dr. Salam
+--   happypaws@petcare.com  (role: shelter, status: active)  - Happy Paws Shelter
+--   pawsrescue@petcare.com (role: shelter, status: pending) - Paws Rescue NGO
+-- ============================================================================
+SELECT 'Run `php database/seed.php` (or `php database/seed.php --reset`) to seed demo data with valid bcrypt hashes.' AS info;
