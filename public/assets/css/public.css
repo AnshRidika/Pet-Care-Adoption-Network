@@ -1,0 +1,291 @@
+@keyframes scrollReveal 
+{
+    from {
+        opacity: 0;
+        transform: translateY(60px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+main 
+{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    flex: 1;
+    width: 100%;
+}
+
+
+main > section 
+{
+    padding: 60px 0;
+    border-bottom: 1px solid rgba(102, 51, 153, 0.1);
+    
+    animation: scrollReveal linear both;
+    animation-timeline: view();
+    animation-range: entry 10% cover 30%;
+}
+
+main > section:last-child 
+{
+    border-bottom: none;
+}
+
+main h2 
+{
+    color: var(--primary-color);
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+main > section > p 
+{
+    text-align: center;
+    color: #555;
+    margin-bottom: 40px;
+    font-size: 1.1rem;
+}
+
+main > section:first-of-type form 
+{
+    display: flex;
+    gap: 20px;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    background: var(--white);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+main > section:first-of-type form label 
+{
+    width: 100%;
+    margin-bottom: 0;
+    font-weight: 600;
+    color: var(--text-dark);
+    text-align: left;
+}
+
+main > section:first-of-type form input,
+main > section:first-of-type form select 
+{
+    flex: 1;
+    min-width: 200px;
+    margin-bottom: 0;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+    background: #fdfdfd;
+}
+
+main > section:first-of-type form input:focus,
+main > section:first-of-type form select:focus 
+{
+    border-color: var(--primary-color);
+    outline: none;
+    box-shadow: 0 0 8px rgba(102, 51, 153, 0.2);
+}
+
+div[style*="display: flex; gap: 20px; flex-wrap: wrap;"] 
+{
+    display: grid !important;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 30px !important;
+    align-items: stretch;
+}
+
+
+main > section:nth-of-type(2) article 
+{
+    background: var(--white);
+    border-radius: 15px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    border-top: 5px solid var(--primary-color);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+main > section:nth-of-type(2) article:hover 
+{
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 20px 40px rgba(102, 51, 153, 0.15);
+}
+
+main > section:nth-of-type(2) article img 
+{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.4s ease;
+}
+
+main > section:nth-of-type(2) article:hover img 
+{
+    transform: scale(1.03);
+}
+
+main > section:nth-of-type(2) article h3 
+{
+    color: var(--primary-color);
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+main > section:nth-of-type(2) article p 
+{
+    color: var(--text-dark);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+main > section:nth-of-type(2) article a 
+{
+    margin-top: auto;
+    display: block;
+    text-decoration: none;
+}
+
+main > section:nth-of-type(2) article button 
+{
+    width: 100%;
+    margin-top: 0;
+    margin-right: 0;
+}
+
+
+main > section:nth-of-type(4) article,
+main > section:nth-of-type(5) article 
+{
+    background: transparent;
+    box-shadow: none;
+    border: none;
+    padding: 0;
+    text-align: center;
+    display: block;
+}
+
+
+main > section:nth-of-type(5) article img 
+{
+    width: 100%;
+    height: auto;
+    max-height: 350px;
+    object-fit: cover;
+    object-position: top center; 
+    border-radius: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    transition: transform 0.4s ease;
+}
+
+main > section:nth-of-type(5) article:hover img 
+{
+    transform: scale(1.02);
+}
+
+main > section:nth-of-type(4) article h3,
+main > section:nth-of-type(5) article h3 
+{
+    color: var(--primary-color);
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+main > section:nth-of-type(4) article p,
+main > section:nth-of-type(5) article p 
+{
+    color: var(--text-dark);
+    font-size: 1.05rem;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+main > section:nth-of-type(4) article button 
+{
+    width: auto;
+    padding: 12px 40px;
+    margin-top: 10px;
+}
+
+
+table 
+{
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--white);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    border: none !important;
+    margin: 0 auto;
+}
+
+table th 
+{
+    background: var(--primary-color);
+    color: var(--white);
+    padding: 15px;
+    text-align: left;
+    font-weight: 600;
+    border: none !important;
+}
+
+table td 
+{
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    color: var(--text-dark);
+    vertical-align: middle;
+}
+
+table tr:hover 
+{
+    background-color: #f1e6fa;
+}
+
+table td img 
+{
+    border-radius: 8px;
+    object-fit: cover;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+
+button, input[type="submit"] 
+{
+    padding: 12px 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: var(--white);
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-hover));
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(102, 51, 153, 0.3);
+    display: inline-block;
+    text-decoration: none;
+}
+
+button:hover, input[type="submit"]:hover 
+{
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 8px 25px rgba(102, 51, 153, 0.5);
+    background: linear-gradient(135deg, var(--primary-hover), var(--primary-color));
+}
